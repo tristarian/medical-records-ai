@@ -36,7 +36,7 @@ way into the chart.
 
 ## HIPAA design summary
 
-The product's [HIPAA technical safeguards document](https://vallarianai.com/cases/medical-evidence/hipaa/)
+The product's [HIPAA technical safeguards document](https://tristarian.com/cases/medical-evidence/hipaa/)
 maps the technical features of Medical Evidence to the HIPAA Security Rule technical
 safeguards, 45 CFR 164.312 — what the code does, where the code and its test are, and
 what the deploying organization still has to do. In its own words:
@@ -91,8 +91,8 @@ screenshots/  the three reference screens (login, adjuster, clinician)
 
 No product code: the implementation lives in a private repo. The full case study, with
 the HIPAA safeguards document, is at
-[vallarianai.com/cases/medical-evidence/](https://vallarianai.com/cases/medical-evidence/).
+[tristarian.com/cases/medical-evidence/](https://tristarian.com/cases/medical-evidence/).
 
 ---
 
-© Vallarian. All rights reserved.
+© Tristarian. All rights reserved.
